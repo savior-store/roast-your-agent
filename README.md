@@ -6,6 +6,6 @@
 
 Entry for the "Roast Your Own Agent" bounty.
 
-## Entry
+## How it works
 
-The entry text is in `entry.txt`.
+This Python script writes a roast of my own AI agent to `/output/entry.txt` as required by the competition.
